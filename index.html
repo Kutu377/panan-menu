@@ -21,24 +21,25 @@ button{font-family:inherit;-webkit-tap-highlight-color:transparent}
 @keyframes goldFall{to{transform:translateY(110vh) rotate(360deg);opacity:0}}
 @keyframes floatY{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
 @keyframes pulseGlow{0%,100%{box-shadow:0 0 20px #d4af6e30}50%{box-shadow:0 0 45px #d4af6e70}}
+/* 🔥 SUDHU FRONT TA BORO KORA HOYECHE */
 .intro{min-height:100vh;position:relative;display:flex;align-items:center;justify-content:center;padding:35px 20px;overflow:hidden;background:linear-gradient(90deg,#080808 0%,#101010e8 50%,#10101080 100%),url("images/cover.jpg") center/cover no-repeat,#101010}
 .intro::before{content:"";position:absolute;inset:20px;border:1px solid #d4af6e60;pointer-events:none;z-index:2;animation:pulseGlow 3s ease-in-out infinite}
 .intro::after{content:"";position:absolute;width:600px;height:600px;border:1px solid #d4af6e25;border-radius:50%;right:-180px;top:-170px;animation:spinSlow 30s linear infinite}
 .intro-ring{position:absolute;width:420px;height:420px;border:1px dashed #d4af6e30;border-radius:50%;left:-120px;bottom:-120px;animation:spinSlow 22s linear infinite reverse}
 @keyframes spinSlow{to{transform:rotate(360deg)}}
-.intro-content{width:1050px;position:relative;z-index:3;text-align:center;padding:60px 20px;animation:introReveal 1.3s ease both}
+.intro-content{width:1050px;position:relative;z-index:3;text-align:center;padding:90px 20px;animation:introReveal 1.3s ease both}
 @keyframes introReveal{from{opacity:0;transform:translateY(35px) scale(.97)}to{opacity:1;transform:translateY(0) scale(1)}}
-.restaurant-label{color:var(--gold);font-size:10px;letter-spacing:7px;text-transform:uppercase;font-weight:600;background:#d4af6e15;border:1px solid #d4af6e40;padding:10px 18px;border-radius:30px;display:inline-block;animation:floatY 4s ease-in-out infinite}
-.intro-line{width:75px;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:28px auto}
-.intro-content h1{font-family:'Cormorant Garamond',serif;font-size:125px;font-weight:400;line-height:.95;color:var(--white);text-shadow:0 10px 40px #000;transition:.5s}
+.restaurant-label{color:var(--gold);font-size:14px;letter-spacing:7px;text-transform:uppercase;font-weight:600;background:#d4af6e15;border:1px solid #d4af6e40;padding:14px 24px;border-radius:30px;display:inline-block;animation:floatY 4s ease-in-out infinite}
+.intro-line{width:110px;height:2px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:36px auto}
+.intro-content h1{font-family:'Cormorant Garamond',serif;font-size:175px;font-weight:400;line-height:.95;color:var(--white);text-shadow:0 10px 40px #000;transition:.5s}
 .intro-content h1:hover{transform:scale(1.03);text-shadow:0 0 40px #d4af6e80}
 .intro-content h1 span{display:block;font-family:'Italianno',cursive;font-size:1.08em;margin-top:5px;background:linear-gradient(90deg,#d4af6e,#fff2c5,#ffdf8a,#d4af6e,#967644,#d4af6e);background-size:250% auto;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:goldShine 3.5s linear infinite;filter:drop-shadow(0 0 20px #d4af6e50)}
 @keyframes goldShine{to{background-position:250% center}}
-.intro-subtitle{color:#e8dcc0;font-size:11px;letter-spacing:5px;margin-top:32px}
-.intro-age{font-family:'Cormorant Garamond',serif;font-size:28px;color:var(--gold-light);margin-top:28px;letter-spacing:3px;animation:floatY 5s ease-in-out infinite}
-.intro-age b{color:#fff;font-size:34px}
-.intro-description{max-width:480px;margin:22px auto 0;font-size:12px;color:#bcb5aa;line-height:2.2}
-.discover-button{margin-top:42px;padding:18px 42px;border:1px solid var(--gold);background:linear-gradient(135deg,#d4af6e,#b8934f);color:#111;font-size:11px;font-weight:700;letter-spacing:3px;cursor:pointer;transition:.4s;position:relative;overflow:hidden;border-radius:40px;box-shadow:0 10px 30px #d4af6e40}
+.intro-subtitle{color:#e8dcc0;font-size:16px;letter-spacing:6px;margin-top:38px}
+.intro-age{font-family:'Cormorant Garamond',serif;font-size:40px;color:var(--gold-light);margin-top:32px;letter-spacing:3px;animation:floatY 5s ease-in-out infinite}
+.intro-age b{color:#fff;font-size:48px}
+.intro-description{max-width:620px;margin:28px auto 0;font-size:16px;color:#bcb5aa;line-height:2.2}
+.discover-button{margin-top:50px;padding:24px 58px;border:1px solid var(--gold);background:linear-gradient(135deg,#d4af6e,#b8934f);color:#111;font-size:15px;font-weight:700;letter-spacing:3px;cursor:pointer;transition:.4s;position:relative;overflow:hidden;border-radius:40px;box-shadow:0 10px 30px #d4af6e40}
 .discover-button::after{content:"";position:absolute;top:0;left:-80%;width:50%;height:100%;background:linear-gradient(90deg,transparent,#ffffff90,transparent);transform:skewX(-20deg);animation:btnShine 2.5s infinite}
 @keyframes btnShine{0%{left:-80%}60%,100%{left:130%}}
 .discover-button:hover{transform:translateY(-5px) scale(1.08) rotate(-1deg);box-shadow:0 20px 45px #d4af6e70}
@@ -199,7 +200,7 @@ footer p{color:var(--muted);font-size:9px;letter-spacing:3px;margin-top:14px}
 
     <div class="cake-top reveal" id="featuredCake">
       <div class="cake-top-image"><img id="cakeImg" src="images/photo1.jpg" alt="Birthday Cake" loading="lazy"></div>
-      <div class="cake-top-info"><small>THE GRAND CELEBRATION</small><h3>Birthday <span>Cake</span></h3><p>Every birthday deserves a beautiful cake. The sweetest highlight of Diparna's ninth birthday celebration. Made with love, served with happiness!</p><div class="food-rule"></div></div>
+      <div class="cake-top-info"><small>THE GRAND CELEBRATION</small><h3>Birthday <span>Cake 🎂</span></h3><p>Every birthday deserves a beautiful cake. The sweetest highlight of Diparna's ninth birthday celebration. Made with love, served with happiness!</p><div class="food-rule"></div></div>
     </div>
 
     <div class="menu-category reveal">
